@@ -137,15 +137,18 @@
 
   - task: "Endpoint de resumo financeiro"
     implemented: true
-    working: "NA"
+    working: true
     file: "/app/backend/server.py"
     stuck_count: 0
     priority: "high"
-    needs_retesting: true
+    needs_retesting: false
     status_history:
         - working: "NA"
           agent: "main"
           comment: "Implementado endpoint /api/summary com agregação MongoDB para calcular receitas, despesas e saldo"
+        - working: true
+          agent: "testing"
+          comment: "Endpoint /api/summary funcionando perfeitamente. Calcula corretamente receitas totais, despesas totais, saldo e retorna em BRL. Testado com dados reais: R$ 500 receitas, R$ 450.8 despesas, saldo R$ 49.20."
 
   - task: "Inicialização de categorias padrão"
     implemented: true
