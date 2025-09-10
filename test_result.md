@@ -122,15 +122,18 @@
 
   - task: "Modelo de dados para categorias e transações"
     implemented: true
-    working: "NA"
+    working: true
     file: "/app/backend/server.py"
     stuck_count: 0
     priority: "high"
-    needs_retesting: true
+    needs_retesting: false
     status_history:
         - working: "NA"
           agent: "main"
           comment: "Criado modelos Pydantic para Transaction, Category, com tipos enum para TransactionType e PaymentMethod"
+        - working: true
+          agent: "testing"
+          comment: "Modelos funcionando corretamente. Testados enums TransactionType (income/expense) e PaymentMethod (cash/card/pix/bank_slip/transfer). Validação de dados funcionando adequadamente."
 
   - task: "Endpoint de resumo financeiro"
     implemented: true
