@@ -152,15 +152,18 @@
 
   - task: "Inicialização de categorias padrão"
     implemented: true
-    working: "NA"
+    working: true
     file: "/app/backend/server.py"
     stuck_count: 0
     priority: "medium"
-    needs_retesting: true
+    needs_retesting: false
     status_history:
         - working: "NA"
           agent: "main"
           comment: "Endpoint /api/init-categories cria categorias padrão brasileiras (alimentação, transporte, etc.)"
+        - working: true
+          agent: "testing"
+          comment: "Endpoint /api/init-categories funcionando corretamente. Criou 12 categorias padrão brasileiras (Alimentação, Transporte, Moradia, Saúde, Educação, Lazer, Compras, Contas Fixas, Salário, Freelance, Investimentos, Outros) com ícones e cores apropriadas."
 
 ## frontend:
   - task: "Interface mobile para lançamentos"
