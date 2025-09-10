@@ -255,6 +255,8 @@ export default function Index() {
         <TouchableOpacity
           style={styles.addButton}
           onPress={() => setModalVisible(true)}
+          accessibilityLabel="Adicionar lançamento"
+          accessibilityRole="button"
         >
           <Ionicons name="add" size={24} color={COLORS.text} />
         </TouchableOpacity>
