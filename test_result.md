@@ -107,15 +107,18 @@
 ## backend:
   - task: "API endpoints para transações financeiras"
     implemented: true
-    working: "NA"  
+    working: true  
     file: "/app/backend/server.py"
     stuck_count: 0
     priority: "high"
-    needs_retesting: true
+    needs_retesting: false
     status_history:
         - working: "NA"
           agent: "main"
           comment: "Implementado sistema completo de transações com CRUD, categorias, resumo financeiro e inicialização de categorias padrão"
+        - working: true
+          agent: "testing"
+          comment: "Testados todos os endpoints CRUD para transações: POST /api/transactions (criação), GET /api/transactions (listagem), PUT /api/transactions/{id} (atualização), DELETE /api/transactions/{id} (exclusão). Todos funcionando corretamente com dados realistas em BRL."
 
   - task: "Modelo de dados para categorias e transações"
     implemented: true
